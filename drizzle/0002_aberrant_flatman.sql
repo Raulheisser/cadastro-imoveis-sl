@@ -1,0 +1,1 @@
+ALTER TABLE `imoveis` MODIFY COLUMN `inscricao_municipal` int NOT NULL;
